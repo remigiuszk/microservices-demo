@@ -1,13 +1,17 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.12.35707.178 d17.12
+VisualStudioVersion = 17.12.35707.178
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{AA653500-C560-468E-B36F-DE4052F9D727}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{9A1E46B3-AF8D-4058-B69E-2CD9C17330C4}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.API", "Services\Catalog\Catalog.API\Catalog.API.csproj", "{DFAAF67E-DB0E-4513-A68F-C17C88A4C5FD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{617375AA-D8B5-4E15-8E76-6F6537C92144}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks", "BuildingBlocks\BuildingBlocks\BuildingBlocks.csproj", "{16F80DD1-271E-48E3-8AE0-BB482B060C06}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,6 +23,10 @@ Global
 		{DFAAF67E-DB0E-4513-A68F-C17C88A4C5FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DFAAF67E-DB0E-4513-A68F-C17C88A4C5FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DFAAF67E-DB0E-4513-A68F-C17C88A4C5FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16F80DD1-271E-48E3-8AE0-BB482B060C06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16F80DD1-271E-48E3-8AE0-BB482B060C06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16F80DD1-271E-48E3-8AE0-BB482B060C06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16F80DD1-271E-48E3-8AE0-BB482B060C06}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -26,5 +34,6 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{9A1E46B3-AF8D-4058-B69E-2CD9C17330C4} = {AA653500-C560-468E-B36F-DE4052F9D727}
 		{DFAAF67E-DB0E-4513-A68F-C17C88A4C5FD} = {9A1E46B3-AF8D-4058-B69E-2CD9C17330C4}
+		{16F80DD1-271E-48E3-8AE0-BB482B060C06} = {617375AA-D8B5-4E15-8E76-6F6537C92144}
 	EndGlobalSection
 EndGlobal
